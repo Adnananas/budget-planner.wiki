@@ -21,3 +21,4 @@
 **Reference**
 - [API Reference](API-Reference)
 - [Coding-standards](coding-standards)
+- [Hosting](Hosting)
