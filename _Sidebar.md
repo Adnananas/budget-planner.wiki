@@ -16,6 +16,7 @@
 - [CI/CD Pipeline](CI-CD-Pipeline)
 - [Release Process](Release-Process)
 - [Hotfix Process](Hotfix-Process)
-
+- [Pipeline-Sequence](pipeline-sequence)
 **Reference**
 - [API Reference](API-Reference)
+- [Coding-standards](coding-standards)
